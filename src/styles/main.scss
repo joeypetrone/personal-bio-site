@@ -471,6 +471,10 @@ h1, h2, h3 {
   gap: 20px;
   font-weight: 500;
 
+  .demo-note {
+    color: var(--text-muted);
+  }
+
   a {
     display: inline-flex;
     align-items: center;

@@ -12,10 +12,13 @@ const cardImage = (project) => {
 };
 
 // "Live site" and "Code" links. Each one only shows when its URL is filled in.
+// With no live URL yet, "demoComingSoon": true shows a note in its place.
 const cardLinks = (project) => {
   const links = [];
   if (project.url) {
     links.push(`<a href="${escapeHtml(project.url)}" target="_blank" rel="noopener">Live site ${icon('external')}</a>`);
+  } else if (project.demoComingSoon) {
+    links.push('<span class="demo-note">Demo coming soon</span>');
   }
   if (project.githubUrl) {
     links.push(`<a href="${escapeHtml(project.githubUrl)}" target="_blank" rel="noopener">${icon('github')} Code</a>`);
