@@ -1,5 +1,16 @@
 {
   "project01": {
+    "title": "Seat Finder",
+    "status": "In progress",
+    "screenshot": "/images/projects/seat-finder.webp",
+    "description": "Finds movie showings where your preferred seats are still open, with an AI agent that watches showtimes and flags a strong match.",
+    "technologiesUsed": "C#, ASP.NET Core (.NET 10), React, TypeScript, Vite, PostgreSQL, EF Core, Anthropic C# SDK",
+    "available": true,
+    "url": "",
+    "githubUrl": "https://github.com/joeypetrone/seat-finder",
+    "demoComingSoon": true
+  },
+  "project02": {
     "title": "SVG Move Studio",
     "screenshot": "/images/projects/svg-move-studio.webp",
     "description": "A web app for creating custom SVG images with built-in editing tools. Changes show on the canvas in real time as you edit each field.",
@@ -8,7 +19,7 @@
     "url": "https://svgmovestudio.com/",
     "githubUrl": "https://github.com/joeypetrone/SVGMoveStudio"
   },
-  "project02": {
+  "project03": {
     "title": "Pin Finder",
     "screenshot": "/images/projects/pin-finder.webp",
     "description": "Built for a land survey technician to find and record each property's corner locations. Uses the Leaflet API to save map locations and set a marker on each corner.",
@@ -16,16 +27,6 @@
     "available": true,
     "url": "https://pinfinder.app/",
     "githubUrl": "https://github.com/joeypetrone/pin-finder"
-  },
-  "project03": {
-    "title": "Seat Finder",
-    "status": "In progress",
-    "screenshot": "/images/projects/seat-finder.webp",
-    "description": "Finds movie showings where your preferred seats are still open, with an AI agent that watches showtimes and flags a strong match.",
-    "technologiesUsed": "C#, ASP.NET Core (.NET 10), React, TypeScript, Vite, PostgreSQL, EF Core, Anthropic C# SDK",
-    "available": true,
-    "url": "",
-    "githubUrl": ""
   },
   "project04": {
     "title": "Pinterest",
