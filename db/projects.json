@@ -20,7 +20,7 @@
   "project03": {
     "title": "Seat Finder",
     "status": "In progress",
-    "screenshot": "",
+    "screenshot": "/images/projects/seat-finder.webp",
     "description": "Finds movie showings where your preferred seats are still open, with an AI agent that watches showtimes and flags a strong match.",
     "technologiesUsed": "C#, ASP.NET Core (.NET 10), React, TypeScript, Vite, PostgreSQL, EF Core, Anthropic C# SDK",
     "available": true,
