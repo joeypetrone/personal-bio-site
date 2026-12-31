@@ -1,29 +1,29 @@
 {
   "tech01": {
-    "name": "OutSystems (Reactive, Traditional Web, Mobile)"
+    "name": "JavaScript / TypeScript"
   },
   "tech02": {
     "name": "C# / .NET"
   },
   "tech03": {
-    "name": "JavaScript / TypeScript"
-  },
-  "tech04": {
     "name": "React"
   },
-  "tech05": {
+  "tech04": {
     "name": "SQL"
+  },
+  "tech05": {
+    "name": "REST API integration"
   },
   "tech06": {
     "name": "Firestore / Firebase"
   },
   "tech07": {
-    "name": "REST API integration"
-  },
-  "tech08": {
     "name": "AI-assisted development (Claude, Claude Code, MCP)"
   },
-  "tech09": {
+  "tech08": {
     "name": "HTML / CSS / Sass"
+  },
+  "tech09": {
+    "name": "OutSystems (Reactive, Traditional Web, Mobile)"
   }
 }

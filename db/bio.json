@@ -1,14 +1,14 @@
 {
   "entry01": {
     "question": "About me",
-    "answer": "I'm a lead developer in Philadelphia with 5+ years building in OutSystems, along with C#/.NET, JavaScript, and SQL."
+    "answer": "I'm a software engineer in Philadelphia with 5+ years building web and mobile apps with OutSystems, JavaScript, SQL, and C#/.NET."
   },
   "entry02": {
     "question": "At Wodify",
-    "answer": "At Wodify, a gym management platform, I led development, moved about 500 million workout records to Firestore, and brought AI-assisted development with Claude into how we shipped features."
+    "answer": "At Wodify, a gym management platform, I built a barcode check-in system, moved about 500 million workout records to Firestore, and used Claude to help ship features faster."
   },
   "entry03": {
     "question": "What I'm doing now",
-    "answer": "Right now I'm building side projects in C#/.NET and React, working on a browser RPG, and looking for my next role."
+    "answer": "Right now I'm building Seat Finder in C#/.NET and React, working on a browser RPG, and looking for my next role."
   }
 }
