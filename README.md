@@ -1,7 +1,7 @@
 # Personal Bio Site
 
 ## Description 
-Personal portfolio site for Joey Petrone, OutSystems lead developer and full-stack developer. Live at [joeydev.net](https://joeydev.net).
+Personal portfolio site for Joey Petrone, software engineer. Live at [joeydev.net](https://joeydev.net).
 
 ## Screenshots
 ### Home (light mode)
